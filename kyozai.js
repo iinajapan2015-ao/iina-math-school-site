@@ -63,7 +63,7 @@
       'お支払い：'+(r.paid>0?'銀行振込':'なし（無料のみ）'),
       '12月特典：'+bonus,
       '学年：'+grade,
-      'ご質問など：'+note
+      'ご質問・単元リクエストなど：'+note
     ].join('\n');
     return {email:email,course:'教材のお申し込み',message:message};
   }
