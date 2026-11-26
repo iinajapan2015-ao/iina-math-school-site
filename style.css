@@ -414,3 +414,83 @@ header{background:rgba(255,252,248,.85);border-bottom:1px solid var(--goldline)}
   .hero-cta .btn{width:auto}
 }
 .notice span{text-wrap:balance;max-width:720px}
+/* ===== 教材ページ（IINA「わかった！」シリーズ）2026-11-27 ===== */
+.kz-price{display:grid;grid-template-columns:1fr 1.25fr;gap:0;background:#fff;border:1px solid var(--gborder);max-width:920px;margin:0 auto}
+.kz-price-main{padding:36px 32px;text-align:center;border-right:1px solid var(--goldline);display:flex;flex-direction:column;justify-content:center}
+.kz-price-main .en{font-family:"Cormorant Garamond",serif;font-weight:600;letter-spacing:.3em;font-size:13.5px;color:var(--orange)}
+.kz-yen{font-size:20px;letter-spacing:.06em;margin-top:6px}
+.kz-yen strong{font-family:"Shippori Mincho",serif;font-size:46px;font-weight:600;letter-spacing:.02em;color:var(--ink)}
+.kz-yen small{font-size:14px;color:var(--sub)}
+.kz-free-line{margin-top:10px;font-size:15px;color:var(--sub)}
+.kz-free-line b{color:#B4601C}
+.kz-price-set{padding:32px}
+.kz-set-title{font-weight:600;letter-spacing:.08em;margin-bottom:12px}
+.kz-set{list-style:none;counter-reset:ks}
+.kz-set li{counter-increment:ks;position:relative;padding:12px 0 12px 44px;border-bottom:1px solid var(--line)}
+.kz-set li:last-child{border-bottom:0}
+.kz-set li::before{content:counter(ks);position:absolute;left:4px;top:12px;width:26px;height:26px;border:1px solid var(--gborder);color:var(--copper);font-size:14px;line-height:24px;text-align:center}
+.kz-set b{display:block;font-weight:600;letter-spacing:.04em}
+.kz-set span{display:block;font-size:14px;color:var(--sub)}
+.kz-bonus{max-width:920px;margin:20px auto 0;background:linear-gradient(180deg,#FFFAF4,#FBF0E4);border:1px solid var(--gborder);padding:20px 26px}
+.kz-bonus b{display:block;color:var(--copper);letter-spacing:.08em;margin-bottom:4px}
+.kz-bonus p{font-size:15px;margin:0}
+.kz-covers{display:grid;grid-template-columns:repeat(5,1fr);gap:18px;margin-top:40px}
+.kz-cover{position:relative;margin:0}
+.kz-cover img,.kz-sample img{display:block;width:100%;height:auto;background:#fff;border:1px solid var(--line);box-shadow:0 10px 24px -14px rgba(120,70,30,.35)}
+.kz-cover figcaption,.kz-sample figcaption{text-align:center;font-size:14px;margin-top:10px;letter-spacing:.06em}
+.kz-free-mark{position:absolute;top:-10px;right:-8px;z-index:1;background:#B4601C;color:#fff;font-size:13px;font-weight:700;letter-spacing:.1em;padding:5px 12px;box-shadow:0 4px 10px -4px rgba(0,0,0,.3)}
+.kz-samples{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;max-width:960px;margin:0 auto}
+.kz-sample{margin:0}
+.kz-table{width:100%;border-collapse:collapse;background:#fff;border-top:1px solid var(--line)}
+.kz-table th,.kz-table td{padding:16px 18px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.kz-table th{width:7.5em;background:var(--bg-soft);font-weight:600;letter-spacing:.06em;white-space:nowrap}
+.kz-units{list-style:none;display:flex;flex-wrap:wrap;gap:8px 18px}
+.kz-units li{display:flex;align-items:center;gap:8px;font-size:15px}
+.kz-st{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.04em;padding:2px 8px;border:1px solid;white-space:nowrap;line-height:1.6}
+.st-free{color:#fff;background:#B4601C;border-color:#B4601C}
+.st-now{color:var(--copper);background:#FFF6EC;border-color:var(--gborder)}
+.st-later{color:var(--sub);background:#fff;border-color:#D9CCC1}
+.kz-legend{font-size:13px;color:var(--sub);margin-top:16px;line-height:2.1}
+.kz-legend .kz-st{margin-right:8px}
+.content ol.kz-flow li b{display:block;letter-spacing:.04em}
+.kz-form-card{max-width:760px;margin:0 auto;background:#fff;border:1px solid var(--line);padding:36px 34px}
+.kz-form fieldset{border:0;padding:0;margin:0 0 20px;min-width:0}
+.kz-form legend{font-weight:600;font-size:15px;margin-bottom:6px}
+.kz-form legend small,.kz-form label small{color:var(--orange-dark);font-size:12px;margin-left:6px}
+.kz-form small.opt{color:var(--sub)}
+.kz-group{margin-top:14px}
+.kz-gname{font-size:13px;font-weight:700;color:var(--copper);letter-spacing:.1em;padding-bottom:6px;border-bottom:1px solid var(--goldline);margin-bottom:6px}
+.contact-form .kz-check{display:flex;align-items:center;gap:12px;min-height:48px;margin:0;padding:6px 4px;font-weight:500;cursor:pointer;border-bottom:1px dashed var(--line)}
+.contact-form .kz-check input{width:22px;height:22px;margin:0;flex:none;accent-color:#B4601C;padding:0}
+.kz-check .kz-cname{flex:1;line-height:1.5}
+.kz-check .kz-st{flex:none}
+.kz-units-field[data-invalid] .kz-group:first-of-type{outline:2px solid #F0A79D;outline-offset:6px}
+.kz-total{display:flex;align-items:baseline;justify-content:flex-end;gap:6px;padding:16px 4px;border-top:2px solid var(--ink);margin-top:4px;font-weight:600;letter-spacing:.06em}
+.kz-total strong{font-family:"Shippori Mincho",serif;font-size:30px;font-weight:600}
+.kz-paynote{font-size:14px;color:var(--sub);background:var(--bg-soft);padding:12px 14px;margin:0 0 22px}
+.kz-paynote[hidden]{display:none}
+.contact-form .kz-agree{align-items:flex-start;border:1px solid var(--line);background:var(--bg-soft);padding:14px;margin:8px 0 22px;font-size:14px;line-height:1.7}
+.contact-form .kz-agree input{margin-top:2px}
+.contact-form .kz-agree small{flex:none;margin-left:0}
+.kz-done{max-width:760px;margin:0 auto;background:#fff;border:1px solid var(--gborder);padding:36px 34px;outline:0}
+.kz-done-title{font-family:"Shippori Mincho",serif;font-size:24px;font-weight:600;letter-spacing:.06em;margin-bottom:14px;color:var(--copper)}
+.kz-done p{margin-bottom:10px}
+.kz-done a{color:var(--copper)}
+.legal-h2{margin-top:64px!important}
+@media (max-width:900px){
+  .kz-covers{grid-template-columns:repeat(3,1fr)}
+}
+@media (max-width:600px){
+  .kz-price{grid-template-columns:1fr}
+  .kz-price-main{border-right:0;border-bottom:1px solid var(--goldline);padding:28px 20px}
+  .kz-price-set{padding:22px 20px}
+  .kz-yen strong{font-size:40px}
+  .kz-bonus{padding:16px 18px}
+  .kz-covers{grid-template-columns:repeat(2,1fr);gap:22px 14px}
+  .kz-samples{grid-template-columns:1fr;max-width:420px}
+  .kz-table th,.kz-table td{display:block;width:100%}
+  .kz-table th{border-bottom:0;padding:12px 14px 6px}
+  .kz-table td{padding:6px 14px 14px}
+  .kz-form-card,.kz-done{padding:26px 18px}
+  .kz-check .kz-st{font-size:11px;padding:2px 6px}
+}
